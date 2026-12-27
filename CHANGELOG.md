@@ -5,6 +5,22 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed — toolchain bump (2026-12-27)
+
+- Node.js `24.20.0` → `26.15.1` (new active LTS line, 24 → 26)
+- Python `3.13.15` → `3.13.18`
+- Go `1.27.1` → `1.27.5`
+- Java `temurin-25.0.4+7.0.LTS` → `temurin-25.0.5+8.0.LTS`
+- Flutter `3.47.2-stable` → `3.50.4-stable`
+- Terraform `1.16.1` → `1.17.3`
+- kubectl `1.37.0` → `1.38.0`
+- Helm `4.2.4` → `4.3.3`
+- asdf `0.20.0` → `0.20.3`
+- Ruby `3.4.10` → `3.4.13`
+- Android command-line tools `14742923` → `17093898` (SHA-256 pin refreshed and
+  verified against Google's repository manifest). SOPS, `android-36`, and
+  `build-tools;36.0.0` were already current.
+
 ### Repository structure
 
 - **The root scripts are now generated.** Edit `src/versions.env`, `src/lib.sh`,
