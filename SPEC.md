@@ -76,22 +76,22 @@ release binary, `awscli` from the official installer, `fastlane` from RubyGems.
 
 ## 4. Pinned toolchain
 
-Source: [`src/versions.env`](./src/versions.env). Last re-baselined 2026-09-03.
+Source: [`src/versions.env`](./src/versions.env). Last re-baselined 2026-12-27.
 
 | Tool      | Version                    |
 |-----------|----------------------------|
-| Node.js   | `24.20.0` (active LTS)     |
-| Python    | `3.13.15`                  |
-| Go        | `1.27.1`                   |
-| Java      | `temurin-25.0.4+7.0.LTS`   |
-| Flutter   | `3.47.2-stable`            |
-| Terraform | `1.16.1`                   |
-| kubectl   | `1.37.0`                   |
-| Helm      | `4.2.4` (Helm 4 GA line)   |
+| Node.js   | `26.15.1` (active LTS)     |
+| Python    | `3.13.18`                  |
+| Go        | `1.27.5`                   |
+| Java      | `temurin-25.0.5+8.0.LTS`   |
+| Flutter   | `3.50.4-stable`            |
+| Terraform | `1.17.3`                   |
+| kubectl   | `1.38.0`                   |
+| Helm      | `4.3.3` (Helm 4 GA line)   |
 | SOPS      | `3.13.3`                   |
-| Ruby      | `3.4.10`                   |
-| asdf      | `0.20.0`                   |
-| Android cmdline-tools | `14742923` (`android-36`, `build-tools;36.0.0`) |
+| Ruby      | `3.4.13`                   |
+| asdf      | `0.20.3`                   |
+| Android cmdline-tools | `17093898` (`android-36`, `build-tools;36.0.0`) |
 
 ## 5. Design principles / constraints
 
